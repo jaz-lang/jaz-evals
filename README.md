@@ -4,6 +4,8 @@ Reproduction package for the evaluation results in ["Harness as a Language: A Mi
 Framework With Maximal Expressivity"](https://arxiv.org/abs/2609.26891): **ten arms across two benchmarks**, with the config each was
 run with.
 
+> *Note: This is for the v1 and v2 versions of the arXiv. If the arXiv has newer versions but this repo hasn't been updated, please be patient :) We're organizing things and will be releasing the newer version of the evals repo soon.*
+
 If you're using JAZ, please cite our paper using the following BibTeX entry:
 ```
 @article{li2026jaz,
